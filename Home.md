@@ -23,13 +23,13 @@ To calculate the percentage pull rate in a gacha game with a pity system, you ne
 
     If the chance of getting a unit in one pull is `P_base`, then the chance of **not** getting the unit is `1 - P_base`. This is because there are only two outcomes: you either get the unit or you don’t.
 
-   Probability of no pull = 1 - P_base
+   **Probability of no pull = 1 - P_base**
 
 2. **Calculate the Probability of Not Getting a Unit in Multiple Pulls**:
 
     If you make `k` pulls, the chance of **not** getting the unit in each pull stacks up. You multiply the chance of not getting the unit for each pull:
 
-    Probability of no pull in k pulls = (1 - P_base)^k
+    **Probability of no pull in k pulls = (1 - P_base)^k**
 
 
 3. **Calculate the Probability of Getting a Unit Within `p` Pulls**:
@@ -37,7 +37,7 @@ To calculate the percentage pull rate in a gacha game with a pity system, you ne
     To find out the chance of getting the unit in `p` pulls, you subtract the chance of not getting it at all from 1:
 
 
-    Probability of pulling the unit in p pulls = 1 - (1 - P_base)^p
+    **Probability of pulling the unit in p pulls = 1 - (1 - P_base)^p**
 
 
     This takes into account both natural pulls and the guaranteed pity pull.
@@ -47,7 +47,7 @@ To calculate the percentage pull rate in a gacha game with a pity system, you ne
     The effective pull rate per pull, considering the pity system, is the average chance of pulling the unit over `p` pulls:
 
 
-    P_effective = (1 - (1 - P_base)^p) / p
+    **P_effective = (1 - (1 - P_base)^p) / p**
 
 
     This formula tells us the adjusted pull rate per pull, which accounts for the effect of pity.
@@ -56,7 +56,7 @@ To calculate the percentage pull rate in a gacha game with a pity system, you ne
 
 To find the effective pull rate:
 
-Effective Pull Rate = (1 - (1 - P_base)^p) / p
+                    **Effective Pull Rate = (1 - (1 - P_base)^p) / p**
 
 
 Multiply this result by 100 to convert it to a percentage.

@@ -56,7 +56,7 @@ To calculate the percentage pull rate in a gacha game with a pity system, you ne
 
 To find the effective pull rate:
 
-    ```Effective Pull Rate = (1 - (1 - P_base)^p) / p```
+    Effective Pull Rate = (1 - (1 - P_base)^p) / p
 
 
 Multiply this result by 100 to convert it to a percentage.

@@ -23,7 +23,7 @@ To calculate the percentage pull rate in a gacha game with a pity system, you ne
 
     If the chance of getting a unit in one pull is `P_base`, then the chance of **not** getting the unit is `1 - P_base`. This is because there are only two outcomes: you either get the unit or you don’t.
 
-     Probability of no pull = 1 - P_base
+```Probability of no pull = 1 - P_base```
 
 2. **Calculate the Probability of Not Getting a Unit in Multiple Pulls**:
 

@@ -1,5 +1,7 @@
 # Gacha Rate Calculator
 
+https://skrumpo.github.io/GachaRateCalc/
+
 This is a simple Gacha Rate Calculator that considers a pity system. It was created for PixelHeros, but it should work for any basic Gacha system with a pity mechanic.
 
 ## The Math

@@ -8,7 +8,7 @@ This is a simple Gacha Rate Calculator that accounts for pity. It was created fo
 To calculate the percentage pull rate with a pity system, you need to consider both the probability of pulling a unit naturally and the guaranteed pull due to the pity system.
 ##### Notation
 
-    **Pbase**​: Base pull probability per pull (e.g., 0.008 for 0.8%).
+    ** Pbase ​: Base pull probability per pull (e.g., 0.008 for 0.8%).
     pp: Number of pulls until pity.
     PeffectivePeffective​: Effective pull rate considering the pity system.
 
